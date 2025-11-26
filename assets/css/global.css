@@ -1,0 +1,224 @@
+/* -----------------------------------------
+   GLOBAL STYLES
+----------------------------------------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  background: #070505;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* -----------------------------------------
+   NAVIGATION BAR
+----------------------------------------- */
+header {
+  background: #292929;
+  padding: 10px 0;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.3);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.navbar {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: #ffffff;
+  font-size: 22px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+
+.nav-links li a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 15px;
+  position: relative;
+  transition: 0.2s ease-in-out;
+}
+
+.nav-links li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0;
+  height: 2px;
+  background: #ffa500;
+  transition: width 0.2s ease-in-out;
+}
+
+.nav-links li a:hover::after,
+.nav-links li a.active::after {
+  width: 100%;
+}
+
+.nav-links li a:hover {
+  color: #ffa31a;
+}
+
+.nav-links li a.active {
+  font-weight: bold;
+  color: #ffa500;
+}
+
+.burger {
+  display: none;
+  flex-direction: column;
+  gap: 4px;
+  cursor: pointer;
+}
+
+.burger span {
+  width: 22px;
+  height: 2px;
+  background: #ffa500;
+}
+
+/* -----------------------------------------
+   BUTTONS
+----------------------------------------- */
+.btn-primary,
+.btn-secondary {
+  display: inline-block;
+  text-decoration: none;
+  border-radius: 999px;
+  transition: 0.2s ease;
+}
+
+.btn-primary {
+  padding: 10px 22px;
+  background: #ffa500;
+  color: #1b1b1b;
+  font-weight: 600;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.btn-primary:hover {
+  background: #ffa500;
+  transform: translateY(-2px);
+}
+
+.btn-secondary {
+  padding: 8px 18px;
+  background: #1b1b1b;
+  color: white;
+}
+
+.btn-secondary:hover {
+  background: #333;
+  transform: translateY(-2px);
+}
+
+/* -----------------------------------------
+   CONTENT CONTAINER
+----------------------------------------- */
+.section {
+  opacity: 0;
+  transform: translateY(15px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.section.in-view {
+  opacity: 1;
+  transform: translateY(0);
+}
+h2, h3, p {
+  margin-bottom: 10px;
+  line-height: 1.4;
+}
+
+.content {
+  max-width: 1400px;
+  margin: 28px auto;
+  padding: 28px;
+  background: #ffa31a;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+
+/* -----------------------------------------
+   TWO-COLUMN SHARED LAYOUT
+----------------------------------------- */
+.two-column {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+/* -----------------------------------------
+   CARD & GRID COMPONENTS
+----------------------------------------- */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+  margin-top: 18px;
+  color:#ffa31a
+}
+
+
+/* Flip card (shared) */
+.flip-card-inner {
+  transition: transform 0.6s;
+}
+.content {
+  background: #1b1b1b !important; /* same as navbar */
+  color: #ffffff; /* white text for readability */
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.25);
+}
+/* -----------------------------------------
+   FOOTER
+----------------------------------------- */
+footer {
+  background: #1b1b1b;
+  color: #e0e0e0;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 40px;
+  font-size: 14px;
+}
+
+/* -----------------------------------------
+   ANIMATIONS SHARED
+----------------------------------------- */
+.fade-in, .slide-up, .slide-left, .slide-right {
+  opacity: 0;
+}
+
+.fade-in.in-view,
+.slide-up.in-view,
+.slide-left.in-view,
+.slide-right.in-view {
+  opacity: 1;
+}
+
+/* -----------------------------------------
+   RESPONSIVENESS SHARED
+----------------------------------------- */
+@media (max-width: 900px) {
+  .two-column {
+    grid-template-columns: 1fr;
+  }
+}

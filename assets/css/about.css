@@ -1,0 +1,73 @@
+/* -----------------------------------------
+   ABOUT — PAGE SPECIFIC
+----------------------------------------- */
+
+.two-column img {
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+}
+
+/* Group Members */
+.group-members .info-card {
+  background: #221f1f;
+  color: #fff;
+}
+
+/* Timeline */
+.timeline {
+  border-left: 3px solid #ffdd57;
+  padding-left: 20px;
+  margin-top: 15px;
+}
+
+.timeline-item {
+  position: relative;
+  margin-bottom: 18px;
+}
+
+.timeline-dot {
+  position: absolute;
+  left: -11px;
+  top: 4px;
+  width: 14px;
+  height: 14px;
+  background: #ffdd57;
+  border-radius: 50%;
+  border: 2px solid #1b1b1b;
+}
+
+.timeline-content h3 {
+  margin-bottom: 6px;
+}
+/* About page cards */
+.info-card {
+  background: #808080;      /* deep blue */
+  color: #ffffff;
+  border-radius: 10px;
+  padding: 18px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+.info-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.22);
+}
+/* About Page Headings */
+.content h2 {
+  color: #ffaa00; /* deep blue theme */
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.content h3 {
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 600;
+  font-style: bold;
+}
+
+.content p {
+  color: #ffffff;
+  font-size: 16px;
+}

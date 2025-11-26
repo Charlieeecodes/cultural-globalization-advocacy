@@ -1,0 +1,194 @@
+/* -----------------------------------------
+   HOMEPAGE — HERO
+----------------------------------------- */
+.hero {
+  position: relative;
+  width: 100%;
+  height: 340px;
+  overflow: hidden;
+}
+
+.hero img {
+  width: 100%;
+  height: 340px;
+  object-fit: cover;
+  filter: brightness(60%);
+  transform: scale(1.05);
+}
+
+.hero-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: white;
+}
+
+.hero-text h2 {
+  font-size: 36px;
+  font-weight: bold;
+}
+
+.hero-text p {
+  font-size: 18px;
+  margin-top: 10px;
+}
+/* Homepage card style */
+.info-card {
+  background: #060505;      /* dark brown */
+  color: #1b1b1b;
+  border-radius: 10px;
+  padding: 18px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+}
+.info-card h3 {
+  color: #ffa500;       /* heading inside card */
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.content .info-card p {
+  color: #ffa500 !important;
+}
+
+
+.info-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 5px 12px rgba(0,0,0,0.14);
+}
+/* Quick Facts highlight box for homepage */
+.highlight-box {
+  background: linear-gradient(135deg, #000000, #000000);
+  color: #ffffff;
+  border-radius: 14px;
+  padding: 25px 50px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.35);
+  backdrop-filter: blur(2px);
+}
+.highlight-box h3 {
+  color: #ffffff;
+  margin-bottom: 10px;
+  margin-left: 20px;
+  font-size: 30px;
+}
+.highlight-box .stats-list li span {
+  color: #ffffff;
+}
+
+/* -----------------------------------------
+   SNAPSHOT LABELS
+----------------------------------------- */
+.snapshot-labels {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.snapshot-labels .label {
+  display: inline-block;
+  margin: 0 10px;
+  padding: 6px 14px;
+  border-radius: 5px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #1b1b1b;
+}
+
+.label.local,
+.label.global,
+.label.hybrid {
+  background: #ffa500;
+}
+
+/* -----------------------------------------
+   BACKGROUND BLUR SECTION
+----------------------------------------- */
+.section-bg {
+  position: relative;
+  border-radius: 15px;
+  padding: 40px;
+  overflow: hidden;
+}
+
+.section-bg::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url('../images/culture-bg.jpg');
+  background-size: cover;
+  background-position: center;
+  filter: blur(12px);
+  z-index: -1;
+  transform: scale(1.1);
+}
+
+.section-bg h2,
+.section-bg p {
+  color: #ffffff;
+}
+
+/* -----------------------------------------
+   PINTEREST MASONRY GALLERY
+----------------------------------------- */
+.masonry-gallery {
+  column-count: 3;
+  column-gap: 18px;
+  padding-top: 10px;
+}
+
+.masonry-item {
+  break-inside: avoid;
+  margin-bottom: 18px;
+  background: #ffa500;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.masonry-item:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+.masonry-item img {
+  width: 100%;
+  display: block;
+}
+
+/* Caption */
+.masonry-caption {
+  padding: 10px 14px;
+  font-size: 14px;
+  background: #000000;
+  color: #ffffff;
+}
+
+/* Media (image/video) rotation */
+.media-element {
+  width: 100%;
+  display: block;
+  opacity: 1;
+  transition: opacity 0.7s ease;
+}
+
+.media-element.fade-out {
+  opacity: 0;
+}
+
+.media-element.fade-in {
+  opacity: 1;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .masonry-gallery {
+    column-count: 2;
+  }
+}
+
+@media (max-width: 600px) {
+  .masonry-gallery {
+    column-count: 1;
+  }
+}

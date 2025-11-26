@@ -1,0 +1,56 @@
+/* -----------------------------------------
+   CONTACT PAGE
+----------------------------------------- */
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.contact-form textarea {
+  height: 120px;
+}
+
+.contact-form button {
+  width: 100%;
+  padding: 12px;
+  background: #1b1b1b;
+  color: white;
+  border: none;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.contact-info p {
+  margin-bottom: 10px;
+}
+/* Contact page cards (if any) */
+.info-card {
+  background: #ffffff;
+  color: #444;
+  border: 1px solid #ddd;
+  padding: 18px;
+  border-radius: 8px;
+}
+/* Contact Typography */
+.content h2 {
+  color: #ffaa00;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.content h3 {
+  color: #ffffff;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.content p {
+  color: #ffffff;
+  font-size: 16px;
+}
